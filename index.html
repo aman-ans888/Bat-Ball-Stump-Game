@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body {
+            text-align : center;
+        }
+    </style>
+    <title>Cricket Game</title>
+</head>
+<body>
+  <h1>Bat Ball Stump Game</h1>
+
+  <button onclick="
+  let computerChoice;
+  let randomNumber = Math.random() * 3;
+  if (randomNumber > 0 && randomNumber < 1) {
+     computerChoice = 'Bat'; 
+    } 
+    else if (randomNumber > 1 && randomNumber < 2) {
+     computerChoice = 'Ball';  
+    } 
+    else {
+     computerChoice ='Stump';  
+    } 
+     
+    let resultMsg;
+    if (computerChoice === 'Ball') {
+    resultMsg  = 'user won'} else if (computerChoice === 'Bat') {
+    resultMsg = 'Draw'} else if (computerChoice === 'Stump'){
+    resultMsg ='computer won'}
+    
+    alert(`You have chosen bat. Computer chose ${computerChoice}. And the reult is :${resultMsg}`);
+  "> Bat </button>
+  <button onclick="
+  let computerChoiceb;
+  let randomNumberb = Math.random() * 3;
+  if (randomNumberb > 0 && randomNumberb < 1) {
+     computerChoiceb = 'Bat'; 
+    } 
+    else if (randomNumberb > 1 && randomNumberb < 2) {
+     computerChoiceb = 'Ball';  
+    } 
+    else {
+     computerChoiceb ='Stump';  
+    } 
+     
+    let resultMsgb;
+    if (computerChoiceb === 'Ball') {
+    resultMsgb  = 'Draw'} else if (computerChoiceb=== 'Bat') {
+    resultMsgb = 'Computer Won'} else if (computerChoiceb === 'Stump'){
+    resultMsgb ='User Won'}
+    
+    alert(`You have chosen ball. Computer chose ${computerChoiceb}. And the reult is :${resultMsgb}`);
+  ">ball</button>
+  <button onclick="
+  let computerChoices;
+  let randomNumbers = Math.random() * 3;
+  if (randomNumbers > 0 && randomNumbers < 1) {
+     computerChoices = 'Bat'; 
+    } 
+    else if (randomNumbers > 1 && randomNumbers < 2) {
+     computerChoices = 'Ball';  
+    } 
+    else {
+     computerChoices ='Stump';  
+    } 
+     
+    let resultMsgs;
+    if (computerChoices === 'Ball') {
+    resultMsgs  = 'user won'} else if (computerChoices === 'Bat') {
+    resultMsgs = 'Computer Won'} else if (computerChoices === 'Stump'){
+    resultMsgs ='Draw'}
+    
+    alert(`You have chosen bat. Computer chose ${computerChoices}. And the reult is :${resultMsgs}`);
+  ">stump</button>
+</body>
+</html>
